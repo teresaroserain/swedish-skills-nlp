@@ -60,6 +60,12 @@ limitation.
 
 ## Data processing
 
+From a clean checkout, reproduce and verify the ten prompt-development CSVs:
+
+```bash
+python src/splitting/reproduce_prompt_development_sources.py --output-dir reproduced_prompt_sources
+```
+
 The two source workbooks are already present under `data/annotation_file/`.
 The following commands rebuild the processed domain files in
 `data/processed/`:
